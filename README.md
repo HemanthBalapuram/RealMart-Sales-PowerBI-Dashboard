@@ -1,6 +1,3 @@
-# RealMart-Sales-PowerBI-Dashboard
-Interactive Power BI Retail Sales Analytics Dashboard
-
 # RealMart Retail Sales Analytics Dashboard (Power BI)
 
 An interactive business intelligence dashboard built in **Microsoft Power BI** to analyze multi-year retail sales performance, product category distribution, regional revenue, and customer payment trends (2021–2023).
