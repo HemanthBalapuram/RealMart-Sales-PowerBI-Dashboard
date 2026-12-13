@@ -16,4 +16,3 @@ An interactive business intelligence dashboard built in **Microsoft Power BI** t
 * **Interactive Slicers:** Filter metrics dynamically by **Product Category** (Clothing, Electronics, Furniture) and **State**.
 * **KPI Cards:** Real-time summary of Total Sales, Order Count, Total Quantity, and Returns.
 * **Trend & Breakdown Charts:** Monthly sales trend line (2021–2023), sub-category horizontal bar chart, category share pie chart, payment-mode treemap, and state-wise geospatial map.
-*
